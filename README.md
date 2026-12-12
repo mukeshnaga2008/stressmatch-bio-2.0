@@ -122,3 +122,20 @@ Team Members:
 
 Developed for scientific decision-support by Team VITALSYNC.  
 Team Members: MUKESH M, KANISHA M, MUGIL P S.
+
+---
+
+## Limitations & Development Roadmap
+
+- **Limitations:** Untested multi-strain microbial consortia remain hypothesis-only until verified via seedling hydro-box and pot assays; dilution-based soil EC readings require saturated-paste conversion awareness.
+- **Roadmap:**
+  - [x] SoilSense, CropMatch, FarmProfit, Stress-Mismatch Detector, Consortium Studio, Supabase RLS schema, and 5-suite calculation tests.
+  - [ ] Connect live Supabase Auth & Postgres persistence to replace local-first demo fallback where hosted.
+  - [ ] Expand crop stress baselines beyond rice (*Oryza sativa* L.) salinity mitigation.
+
+## Scientific References
+
+- **Maas-Hoffman Crop Salinity Response Model:** Threshold-slope yield reduction modeling under electrical conductivity ($EC_e$) stress.
+- **Peer-Reviewed Microbial Literature:** Curated strain entries (*Bacillus amyloliquefaciens* RWL-1, *Pseudomonas putida* GAP-P45) linked with DOIs inside `/references`.
+
+Licensed under the [MIT License](./LICENSE).
